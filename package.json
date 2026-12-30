@@ -1,0 +1,36 @@
+{
+  "name": "codex-bridge-mcp",
+  "version": "2.1.0",
+  "description": "Zero-dependency MCP server wrapping OpenAI Codex CLI with async background jobs and persistent logs.",
+  "type": "module",
+  "main": "./server.mjs",
+  "bin": {
+    "codex-bridge-mcp": "./server.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check server.mjs",
+    "test": "node tests/smoke.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mogeku/codex-bridge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mogeku/codex-bridge/issues"
+  },
+  "homepage": "https://github.com/mogeku/codex-bridge#readme",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "codex",
+    "openai-codex",
+    "mcp-server",
+    "async-jobs"
+  ],
+  "author": "mogeku",
+  "license": "MIT"
+}
